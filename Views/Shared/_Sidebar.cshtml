@@ -1,0 +1,94 @@
+@{
+    var currentController = ViewContext.RouteData.Values["controller"]?.ToString();
+    var currentAction = ViewContext.RouteData.Values["action"]?.ToString();
+}
+
+<aside id="sidebar" class="sidebar d-flex flex-column border-end">
+	<div class="p-3 d-flex align-items-center justify-content-between">
+		<a class="brand d-flex align-items-center text-decoration-none" asp-controller="Home" asp-action="Index">
+			<img src="~/img/corelink-logo.png" alt="MK.Pharmacy" class="brand-logo me-2" />
+			<span class="brand-name">MK.Pharmacy</span>
+		</a>
+	</div>
+	<ul class="nav nav-pills flex-column mb-auto">
+		@{
+			var userRole = Context.Session.GetString("UserRole");
+		}
+
+		@if (userRole == "Admin")
+		{
+			<li class="nav-item">
+				<a class="nav-link @(currentController == "Home" ? "active": "")" asp-controller="Home" asp-action="Index">
+					<i class="nav-icon"><img src="~/img/dashboard.png" alt="Dashboard" /></i>
+					<span>Dashboard</span>
+				</a>
+			</li>
+			<li class="nav-item">
+				<a class="nav-link @(currentController == "Inventory" ? "active" : "")" asp-controller="Inventory" asp-action="Index">
+					<i class="nav-icon"><img src="~/img/inventory.png" alt="Inventory" /></i>
+					<span>Inventory</span>
+				</a>
+			</li>
+			<li class="nav-item">
+				<a class="nav-link @(currentController == "Sales" ? "active" : "")" asp-controller="Sales" asp-action="Index">
+					<i class="nav-icon"><img src="~/img/sales.png" alt="Sales" /></i>
+					<span>Sales</span>
+				</a>
+			</li>
+			<li class="nav-item">
+				<a class="nav-link @(currentController == "Reports" ? "active" : "")" asp-controller="Reports" asp-action="Index">
+					<i class="nav-icon"><img src="~/img/reports.png" alt="Reports" /></i>
+					<span>Reports</span>
+				</a>
+			</li>
+			<li class="nav-item">
+				<a class="nav-link @(currentController == "Finance" ? "active" : "")" asp-controller="Finance" asp-action="Index">
+					<i class="nav-icon"><img src="~/img/finance.png" alt="Finance" /></i>
+					<span>Finance & Accounting</span>
+				</a>
+			</li>
+			<li class="nav-item">
+				<a class="nav-link @(currentController == "Cashier" ? "active" : "")" asp-controller="Cashier" asp-action="Index">
+					<i class="nav-icon"><img src="~/img/cashiers.png" alt="Cashiers" /></i>
+					<span>Cashiers</span>
+				</a>
+			</li>
+			<li class="nav-item">
+				<a class="nav-link @(currentController == "Audit" ? "active" : "")" asp-controller="Audit" asp-action="Index">
+					<i class="nav-icon"><img src="~/img/audit.png" alt="Audit Logs" /></i>
+					<span>Logs</span>
+				</a>
+			</li>
+			<li class="nav-item">
+				<a class="nav-link @(currentController == "Backup" ? "active" : "")" asp-controller="Backup" asp-action="Index">
+					<i class="nav-icon"><img src="~/img/backup.png" alt="Backup & Restore" /></i>
+					<span>Backup & Restore</span>
+				</a>
+			</li>
+		}
+	</ul>
+
+	<!-- User Profile Section -->
+	<div class="mt-auto p-3 border-top">
+		<div class="d-flex align-items-center justify-content-between">
+			<div class="d-flex align-items-center">
+				<div>
+					<div class="fw-semibold text-dark">@Context.Session.GetString("UserName")</div>
+					<div class="small text-muted">@Context.Session.GetString("UserEmail")</div>
+					<div class="small">
+						@{
+							var role = Context.Session.GetString("UserRole");
+							var roleColor = role switch
+							{
+								"Admin" => "text-warning",
+								"User" => "text-info",
+								_ => "text-muted"
+							};
+						}
+						<span class="@roleColor fw-bold">@role</span>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</aside> 

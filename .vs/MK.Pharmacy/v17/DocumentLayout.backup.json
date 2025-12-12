@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Jax\\source\\repos\\MK.Pharmacy\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D7A856F9-B689-43A0-B1E2-91F4BA24F4E5}|MK.Pharmacy.csproj|c:\\users\\jax\\source\\repos\\mk.pharmacy\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D7A856F9-B689-43A0-B1E2-91F4BA24F4E5}|MK.Pharmacy.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7A856F9-B689-43A0-B1E2-91F4BA24F4E5}|MK.Pharmacy.csproj|c:\\users\\jax\\source\\repos\\mk.pharmacy\\wwwroot\\js\\inventory.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{D7A856F9-B689-43A0-B1E2-91F4BA24F4E5}|MK.Pharmacy.csproj|solutionrelative:wwwroot\\js\\inventory.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7A856F9-B689-43A0-B1E2-91F4BA24F4E5}|MK.Pharmacy.csproj|c:\\users\\jax\\source\\repos\\mk.pharmacy\\wwwroot\\css\\inventory.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{D7A856F9-B689-43A0-B1E2-91F4BA24F4E5}|MK.Pharmacy.csproj|solutionrelative:wwwroot\\css\\inventory.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7A856F9-B689-43A0-B1E2-91F4BA24F4E5}|MK.Pharmacy.csproj|c:\\users\\jax\\source\\repos\\mk.pharmacy\\views\\inventory\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D7A856F9-B689-43A0-B1E2-91F4BA24F4E5}|MK.Pharmacy.csproj|solutionrelative:views\\inventory\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Jax\\source\\repos\\MK.Pharmacy\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Jax\\source\\repos\\MK.Pharmacy\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAACQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-12T04:50:03.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "inventory.css",
+              "DocumentMoniker": "C:\\Users\\Jax\\source\\repos\\MK.Pharmacy\\wwwroot\\css\\inventory.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\inventory.css",
+              "ToolTip": "C:\\Users\\Jax\\source\\repos\\MK.Pharmacy\\wwwroot\\css\\inventory.css",
+              "RelativeToolTip": "wwwroot\\css\\inventory.css",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAADcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-12T04:49:43.301Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "inventory.js",
+              "DocumentMoniker": "C:\\Users\\Jax\\source\\repos\\MK.Pharmacy\\wwwroot\\js\\inventory.js",
+              "RelativeDocumentMoniker": "wwwroot\\js\\inventory.js",
+              "ToolTip": "C:\\Users\\Jax\\source\\repos\\MK.Pharmacy\\wwwroot\\js\\inventory.js",
+              "RelativeToolTip": "wwwroot\\js\\inventory.js",
+              "ViewState": "AgIAAJoAAAAAAAAAAAAiwJ8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-12-12T04:42:26.137Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Jax\\source\\repos\\MK.Pharmacy\\Views\\Inventory\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Inventory\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Jax\\source\\repos\\MK.Pharmacy\\Views\\Inventory\\Index.cshtml",
+              "RelativeToolTip": "Views\\Inventory\\Index.cshtml",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAmwGcAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-12T04:40:24.591Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
